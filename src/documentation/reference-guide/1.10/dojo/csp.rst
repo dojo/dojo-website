@@ -36,6 +36,19 @@ The Dojo configuration must include the following settings:
 	  }
   }
 
+With ``'dojo-v1x-i18n-Api': false``, Dojo doesn't load another locale when a function or a widget asks for it. If the
+application uses locales other than the one of the page, for example in ``number.format(value, {locale: 'es'})`` or in a
+widget with ``lang: 'fr'``, list them in :ref:`extraLocale <dojo/_base/config>`:
+
+.. js ::
+
+  {
+    extraLocale: ['es', 'fr']
+  }
+
+Use the exact code of each locale: ``'es'`` doesn't cover ``'es-co'``. If a locale is missing, that ``number.format``
+throws a ``TypeError`` and the ``messages`` of that widget are ``undefined``.
+
 Code restrictions
 -----------------
 
