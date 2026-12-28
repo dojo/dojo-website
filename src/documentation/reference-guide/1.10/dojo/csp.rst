@@ -61,6 +61,8 @@ Code restrictions
   expressions. This works with ``eval()``, but is not valid JSON5 and will not work with CSP restrictions.
 * :ref:`dojo/xhr <dojo/xhr>`, :ref:`dojo/request <dojo/request>`
   - avoid ``handleAs: 'javascript'``
+* :ref:`dojo/_base/array <dojo/_base/array>`, :ref:`dojo/NodeList <dojo/NodeList>`
+  - pass functions, not strings of code, to ``every``, ``some``, ``forEach``, ``map`` and ``filter``
 * Avoid using the :ref:`dojo/io/script <dojo/io/script>` and :ref:`dojo/request/script <dojo/request/script>` modules
 * Avoid using the :ref:`dojo/rpc/RpcService <dojo/rpc/RpcService>` module
 
