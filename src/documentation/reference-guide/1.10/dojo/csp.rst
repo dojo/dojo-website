@@ -54,6 +54,8 @@ Code restrictions
 
 * All application modules must be AMD; no pre-1.7 Dojo modules
 * No inline JavaScript
+* No ``data-dojo-config`` attribute
+  - Dojo must be configured with a ``dojoConfig.js`` file loaded in a ``script`` element before ``dojo.js``
 * All attributes parsed with :ref:`dojo/parser <dojo/parser>` (e.g. ``data-dojo-props``) must conform to
   `JSON5 <http://json5.org/>`_ syntax
   - no JavaScript identifiers or expressions in data attributes
@@ -71,8 +73,7 @@ Dojo 1.16 and earlier
 
 Earlier versions of Dojo must follow all the restrictions listed above plus the following:
 
-* No data attributes (``data-dojo-props``, ``data-dojo-config``)
-  - Dojo must be configured with a ``dojoConfig.js`` file loaded in a ``script`` element
+* No data attributes (``data-dojo-props``)
   - widgets must be configured programmatically instead of using ``data-dojo-props`` in the markup
 
 See Also
